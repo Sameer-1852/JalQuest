@@ -11,22 +11,22 @@ const About = () => {
 
       <h2 style={styles.subheading}>🛠️ Tech Stack</h2>
       <ul style={styles.list}>
-        <li>⚛️ <strong>Frontend:</strong> React.js, Axios, React-Webcam</li>
-        <li>☕ <strong>Backend:</strong> Spring Boot (Java), JPA, Hibernate</li>
-        <li>🛢️ <strong>Database:</strong> PostgreSQL (Neon.tech)</li>
-        <li>🚀 <strong>Deployment:</strong> Netlify (Frontend), Render (Backend)</li>
+        <li><strong>Frontend:</strong> React.js, Axios, React-Webcam</li>
+        <li><strong>Backend:</strong> Spring Boot (Java), JPA, Hibernate</li>
+        <li><strong>Database:</strong> PostgreSQL (Neon.tech)</li>
+        <li><strong>Deployment:</strong> Netlify (Frontend), Render (Backend)</li>
       </ul>
 
       <h2 style={styles.subheading}>📖 How to Use JalQuest</h2>
       <ul style={styles.list}>
         <li>
-          📝 <strong>Tasks:</strong> View assigned eco-friendly challenges (like rainwater harvesting or leak fixing) and upload "Before" and "After" photos using your webcam.
+           <strong>Tasks:</strong> View assigned eco-friendly challenges (like rainwater harvesting or leak fixing) and upload "Before" and "After" photos using your webcam.
         </li>
         <li>
-          🏆 <strong>Leaderboard:</strong> This is currently a <em>preview-only section</em> and will be integrated with live task scores in upcoming updates.
+           <strong>Leaderboard:</strong> This is currently a <em>preview-only section</em> and will be integrated with live task scores in upcoming updates.
         </li>
         <li>
-          🎁 <strong>Redeem:</strong> Also in prototype stage — the idea is to convert Boonds into real-world rewards in the future.
+           <strong>Redeem:</strong> Also in prototype stage — the idea is to convert Boonds into real-world rewards in the future.
         </li>
       </ul>
 

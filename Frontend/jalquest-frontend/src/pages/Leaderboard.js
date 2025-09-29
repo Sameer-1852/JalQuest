@@ -7,9 +7,9 @@ const Leaderboard = () => {
   useEffect(() => {
     // Replace this later with Axios call to backend
     const dummyData = [
-      { name: "Devansh", boonds: 92 },
-      { name: "Vaibhav", boonds: 85 },
-      { name: "Sameer", boonds: 74 },
+      { name: "Sameer", boonds: 92 },
+      { name: "Devansh", boonds: 85 },
+      { name: "Vaibhav", boonds: 74 },
       { name: "Harshita", boonds: 60 },
       { name: "example", boonds: 49 },
     ];
